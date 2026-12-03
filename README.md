@@ -1,6 +1,6 @@
 # MasterKi plugin for Claude
 
-MasterKi connects Claude to your Anki decks. This plugin lets Claude (Claude Code and Cowork) turn a conversation, notes or vocabulary into flashcards, and search, edit and tidy the cards you already have. MasterKi syncs every change to Anki through AnkiWeb. The connector is free, and you don't need to install the MasterKi app; it's there if you want to review on your phone.
+MasterKi connects Claude to your Anki decks. This plugin lets Claude (Claude chat, Cowork and Claude Code) turn a conversation, notes or vocabulary into flashcards, and search, edit and tidy the cards you already have. MasterKi syncs every change to Anki through AnkiWeb. The connector is free, and you don't need to install the MasterKi app; it's there if you want to review on your phone.
 
 The same repository is also a [Gemini CLI extension](#gemini-cli).
 
@@ -14,13 +14,26 @@ The same repository is also a [Gemini CLI extension](#gemini-cli).
 
 ## Install
 
-```bash
-# From the Claude plugin directory, once listed:
-/plugin install masterki
-# Or straight from this repository:
-/plugin marketplace add https://github.com/harryob2/masterki-claude-plugin
+From the official Claude plugin directory, once listed:
+
+```
 /plugin install masterki
 ```
+
+From this repository (Claude Code 2.1.275 or later, one step):
+
+```
+/plugin install masterki --marketplace harryob2/masterki-claude-plugin
+```
+
+Or add the marketplace, then install:
+
+```
+/plugin marketplace add harryob2/masterki-claude-plugin
+/plugin install masterki@masterki
+```
+
+On claude.ai or the Claude desktop app: **Customize > Plugins > Add > Add marketplace**, enter `harryob2/masterki-claude-plugin`, then install MasterKi from that marketplace.
 
 ## Connect your account
 
