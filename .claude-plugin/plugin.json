@@ -1,7 +1,7 @@
 {
   "name": "masterki",
   "displayName": "MasterKi",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Make flashcards and search, edit and tidy your Anki decks from Claude. MasterKi syncs them to Anki through AnkiWeb. Free; no app needed.",
   "author": {
     "name": "MasterKi",
