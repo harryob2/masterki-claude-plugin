@@ -35,6 +35,8 @@ Or add the marketplace, then install:
 
 On claude.ai or the Claude desktop app: **Customize > Plugins > Add > Add marketplace**, enter `harryob2/masterki-claude-plugin`, then install MasterKi from that marketplace.
 
+The same marketplace also lists `masterki-flashcards` from `plugins/masterki`. That copy is for a fresh Claude plugin directory submission; it provides the same tools as the root `masterki` plugin. Existing `/plugin install masterki` installs are unchanged.
+
 ## Connect your account
 
 The first time Claude uses MasterKi, it opens a MasterKi sign-in page:

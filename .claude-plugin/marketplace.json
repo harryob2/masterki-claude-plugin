@@ -1,11 +1,20 @@
 {
   "name": "masterki",
   "description": "MasterKi: make Anki flashcards and edit your decks from Claude",
-  "owner": { "name": "MasterKi", "url": "https://masterki.org" },
+  "owner": {
+    "name": "MasterKi",
+    "url": "https://masterki.org"
+  },
   "plugins": [
     {
       "name": "masterki",
       "source": "./",
+      "description": "Make flashcards and search, edit and tidy your Anki decks from Claude. Free; syncs through AnkiWeb.",
+      "homepage": "https://masterki.org/ai-apps"
+    },
+    {
+      "name": "masterki-flashcards",
+      "source": "./plugins/masterki",
       "description": "Make flashcards and search, edit and tidy your Anki decks from Claude. Free; syncs through AnkiWeb.",
       "homepage": "https://masterki.org/ai-apps"
     }
