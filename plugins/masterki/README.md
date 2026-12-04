@@ -64,7 +64,7 @@ In short:
 
 - **What is collected:** the card text Claude sends or asks to change, the name of the AI app, and OAuth tokens (stored only as SHA-256 hashes). With deck access, MasterKi's server keeps a copy of your Anki collection without media, synced with AnkiWeb, to answer Claude's requests. MasterKi does not receive your conversation.
 - **AnkiWeb:** set up AnkiWeb in the MasterKi app. MasterKi uses the linked account to sync your decks.
-- **Third parties:** card and collection data are not sold or shared and are not sent to AI providers by the connector. Email sign-in is checked by Google Firebase Authentication.
+- **Third parties:** Claude receives the card and deck data you ask it to work with. MasterKi uses Google Firebase Authentication for MasterKi sign-in.
 - **Retention:** the server copy of your collection is deleted after 30 days without use; backups last up to 7 days; access tokens 7 days and refresh tokens 365 days, or until you disconnect. Deleting your MasterKi account deletes all of it.
 - **Contact:** [hello@masterki.org](mailto:hello@masterki.org)
 
