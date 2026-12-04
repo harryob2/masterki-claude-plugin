@@ -1,6 +1,6 @@
 # MasterKi Flashcards plugin for Claude
 
-MasterKi connects Claude to your Anki decks. This plugin lets Claude (Claude chat, Cowork and Claude Code) turn a conversation, notes or vocabulary into flashcards, and search, edit and tidy the cards you already have. MasterKi syncs every change to Anki through AnkiWeb. The connector is free, and you don't need to install the MasterKi app; it's there if you want to review on your phone.
+MasterKi connects Claude to your Anki decks. This plugin lets Claude (Claude chat, Cowork and Claude Code) turn a conversation, notes or vocabulary into flashcards, and search, edit and tidy the cards you already have. You can save cards to your MasterKi inbox as soon as you connect. To sync with your existing Anki decks, connect AnkiWeb in the MasterKi app.
 
 This folder is a self-contained copy of the MasterKi Claude plugin, published under the name `masterki-flashcards`. The repository root remains the original `masterki` plugin so existing installs keep working.
 
@@ -8,7 +8,7 @@ This folder is a self-contained copy of the MasterKi Claude plugin, published un
 
 | Component | What it does |
 | --- | --- |
-| `.mcp.json` | Connects Claude to MasterKi's remote MCP server at `https://masterki.org/mcp`: `list_decks`, `search_notes`, `read_notes`, `add_notes`, `edit_notes`, `delete_notes`, and `add_flashcards`. |
+| `.mcp.json` | Connects Claude to MasterKi's remote MCP server at `https://masterki.org/claude/mcp`: `list_decks`, `search_notes`, `read_notes`, `add_notes`, `edit_notes`, `delete_notes`, `add_flashcards`, and `view_flashcards`. |
 | `skills/make-flashcards` | Tells Claude how to write good flashcards (one fact per card, short answers, consistent direction for language cards), avoid duplicates, and edit or delete cards safely. |
 
 ## Install
@@ -40,9 +40,9 @@ The first time Claude uses MasterKi, it opens a MasterKi sign-in page:
 
 1. **Sign in or create a free account** with Apple, Google or email. If you already use the MasterKi app, you can type a pairing code from **Settings → Connect MasterKi to AI apps** instead.
 2. **Choose** whether Claude's changes apply straight away or wait for your approval.
-3. **Sign in to AnkiWeb** (Anki's free sync service) so cards reach your decks. You can also do it later at https://masterki.org/connect/ankiweb. Your AnkiWeb password is used once to get a sync key and is never stored.
+3. **Connect AnkiWeb in the MasterKi app** to sync with your existing Anki decks. Sign in to MasterKi with the same account there.
 
-Approve waiting changes at https://masterki.org/connect/changes or in the MasterKi app. To disconnect, remove the connector in Claude, or open **Settings → Connect MasterKi to AI apps** in the app.
+Approve waiting changes at https://masterki.org/claude/connect/changes or in the MasterKi app. To disconnect, remove the connector in Claude, or open **Settings → Connect MasterKi to AI apps** in the app.
 
 ## Usage
 
@@ -63,7 +63,7 @@ Full policy: https://masterki.org/privacy
 In short:
 
 - **What is collected:** the card text Claude sends or asks to change, the name of the AI app, and OAuth tokens (stored only as SHA-256 hashes). With deck access, MasterKi's server keeps a copy of your Anki collection without media, synced with AnkiWeb, to answer Claude's requests. MasterKi does not receive your conversation.
-- **AnkiWeb:** if you sign in to AnkiWeb on masterki.org, your password is passed to AnkiWeb once to get a sync key and is never stored. The sync key is stored encrypted.
+- **AnkiWeb:** set up AnkiWeb in the MasterKi app. MasterKi uses the linked account to sync your decks.
 - **Third parties:** card and collection data are not sold or shared and are not sent to AI providers by the connector. Email sign-in is checked by Google Firebase Authentication.
 - **Retention:** the server copy of your collection is deleted after 30 days without use; backups last up to 7 days; access tokens 7 days and refresh tokens 365 days, or until you disconnect. Deleting your MasterKi account deletes all of it.
 - **Contact:** [hello@masterki.org](mailto:hello@masterki.org)
