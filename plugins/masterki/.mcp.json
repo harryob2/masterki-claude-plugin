@@ -2,7 +2,7 @@
   "mcpServers": {
     "masterki": {
       "type": "http",
-      "url": "https://masterki.org/mcp"
+      "url": "https://masterki.org/claude/mcp"
     }
   }
 }
