@@ -5,9 +5,9 @@ description: Write good spaced-repetition flashcards and save them to the user's
 
 # Flashcards with MasterKi
 
-MasterKi connects Claude to the user's Anki collection through AnkiWeb. The connector is free. Depending on what the account has set up, Claude has one of two sets of tools:
+MasterKi connects the AI app to the user's Anki collection through AnkiWeb. The connector is free. Depending on what the account has set up, the assistant has one of two sets of tools:
 
-- **Deck access** (`list_decks`, `search_notes`, `read_notes`, `add_notes`, `edit_notes`, `delete_notes`): Claude works on the user's real Anki decks. Each change either applies straight away or waits for the user to approve it, as the user chose when connecting. The tool result says which.
+- **Deck access** (`list_decks`, `search_notes`, `read_notes`, `add_notes`, `edit_notes`, `delete_notes`): the assistant works on the user's real Anki decks. Each change either applies straight away or waits for the user to approve it, as the user chose when connecting. The tool result says which.
 - **Inbox only** (`add_flashcards`): cards go to MasterKi, which puts them in Anki once the user has signed in to AnkiWeb, or holds them until they open the MasterKi app.
 
 Use whichever tools are present. Never invent tool names.
@@ -28,7 +28,7 @@ Use whichever tools are present. Never invent tool names.
 2. With deck access, call `list_decks` first and pick the deck the user named or the one that clearly fits. Before adding to an existing deck, `search_notes` for a few key terms so you don't add duplicates.
 3. Show the cards briefly, or just save them if the user asked you to go ahead.
 4. Save with `add_notes` (deck access) or `add_flashcards`. Send at most 50 cards per call; split larger sets.
-5. Relay the result in the user's terms: how many were added, whether they are waiting for approval (and where to approve: the MasterKi app or masterki.org/connect/changes), and any that were skipped as duplicates.
+5. Relay the result in the user's terms: how many were added, whether they are waiting for approval (and where to approve: the MasterKi app or the review link in the tool result), and any that were skipped as duplicates.
 
 ## Finding and changing cards
 
@@ -37,12 +37,12 @@ Use whichever tools are present. Never invent tool names.
 - **Deleting throws away review history.** Only call `delete_notes` when the user has clearly asked for those cards to go, list what will be deleted, and set `confirm` to true only after they agree.
 - Prefer small, reviewable batches over one huge change.
 
-## If something isn't set up
+## Showing cards
 
-Tool results explain what the user needs to do, with a link. Pass that on instead of retrying:
+Use `view_flashcards` to show the exact front and back of unsaved drafts, or to show existing cards by note ID after finding them with `search_notes`. Previewing leaves the collection as it was.
 
-- **Not signed in to MasterKi:** the connector opens a MasterKi sign-in page. Continue with Apple or Google, or an email account, creates a free account. No app is needed.
-- **AnkiWeb not connected:** the user signs in to AnkiWeb once at https://masterki.org/connect/ankiweb (or in the MasterKi app). An AnkiWeb account is free at ankiweb.net. Their AnkiWeb password is not stored.
-- **Changes waiting for approval:** the user approves them at https://masterki.org/connect/changes or in the MasterKi app.
+## Connect MasterKi to Claude
 
-Full guide: https://masterki.org/ai-apps
+- **MasterKi account:** when prompted, sign in with Apple, Google or email. You can also use a pairing code from the MasterKi app.
+- **AnkiWeb setup:** To sync with your existing Anki decks, connect AnkiWeb in the MasterKi app. You can save cards to your MasterKi inbox before linking.
+- **Approval:** review changes in the MasterKi app or follow the review link in the tool result.
