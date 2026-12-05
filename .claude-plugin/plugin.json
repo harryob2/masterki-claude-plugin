@@ -1,8 +1,8 @@
 {
   "name": "masterki",
   "displayName": "MasterKi",
-  "version": "1.1.1",
-  "description": "Make flashcards and search, edit and tidy your Anki decks from Claude. MasterKi syncs them to Anki through AnkiWeb. Free; no app needed.",
+  "version": "1.2.0",
+  "description": "Make flashcards and search, edit and tidy your Anki decks from Claude. To sync with your existing Anki decks, connect AnkiWeb in the MasterKi app.",
   "author": {
     "name": "MasterKi",
     "url": "https://masterki.org"
@@ -22,6 +22,6 @@
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://masterki.org/privacy",
   "supportUrl": "https://masterki.org/ai-apps",
-  "documentationUrl": "https://masterki.org/ai-apps",
+  "documentationUrl": "https://masterki.org/ai-apps#claude",
   "termsOfServiceUrl": "https://masterki.org/terms"
 }

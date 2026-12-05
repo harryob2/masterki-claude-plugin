@@ -9,7 +9,7 @@
     {
       "name": "masterki",
       "source": "./",
-      "description": "Make flashcards and search, edit and tidy your Anki decks from Claude. Free; syncs through AnkiWeb.",
+      "description": "Make flashcards and search, edit and tidy your Anki decks from Claude. Connect AnkiWeb in the MasterKi app to sync your decks.",
       "homepage": "https://masterki.org/ai-apps"
     },
     {
