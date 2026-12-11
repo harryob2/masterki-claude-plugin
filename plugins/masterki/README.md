@@ -54,7 +54,7 @@ Approve waiting changes at https://masterki.org/claude/connect/changes or in the
 
 ## Documentation
 
-Setup and usage: https://masterki.org/ai-apps#claude
+Setup and usage: https://masterki.org/guides/connect-anki-to-claude/
 
 ## Privacy Policy
 

@@ -10,13 +10,13 @@
       "name": "masterki",
       "source": "./",
       "description": "Make flashcards and search, edit and tidy your Anki decks from Claude. Connect AnkiWeb in the MasterKi app to sync your decks.",
-      "homepage": "https://masterki.org/ai-apps"
+      "homepage": "https://masterki.org/guides/connect-anki-to-claude/"
     },
     {
       "name": "masterki-flashcards",
       "source": "./plugins/masterki",
       "description": "Make flashcards and search, edit and tidy your Anki decks from Claude. Connect AnkiWeb in the MasterKi app to sync your decks.",
-      "homepage": "https://masterki.org/ai-apps"
+      "homepage": "https://masterki.org/guides/connect-anki-to-claude/"
     }
   ]
 }
