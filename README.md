@@ -8,9 +8,9 @@ The same repository is also a [Gemini CLI extension](#gemini-cli).
 
 | Component | What it does |
 | --- | --- |
-| `.mcp.json` | Connects Claude to MasterKi's remote MCP server at `https://masterki.org/claude/mcp`: `list_decks`, `search_notes`, `read_notes`, `add_notes`, `edit_notes`, `delete_notes`, `add_flashcards`, and `view_flashcards`. |
+| `.mcp.json` | Connects Claude to MasterKi's remote MCP server at `https://masterki.org/claude/mcp`: `list_decks`, `search_notes`, `read_notes`, `prepare_cards`, `add_notes`, `edit_notes`, `delete_notes`, `add_flashcards`, and `view_flashcards`. |
 | `gemini-extension.json`, `GEMINI.md` | Gemini CLI extension. Gemini connects to `https://masterki.org/mcp`; see the Gemini CLI section and `GEMINI.md`. |
-| `skills/make-flashcards` | Tells Claude how to write good flashcards (one fact per card, short answers, consistent direction for language cards), avoid duplicates, and edit or delete cards safely. |
+| `skills/make-flashcards` | Tells Claude how to write good flashcards (in the style of the user's own deck, one fact per card, short answers), skip words they already have, and edit or delete cards safely. |
 
 ## Install
 

@@ -8,8 +8,8 @@ This folder is a self-contained copy of the MasterKi Claude plugin, published un
 
 | Component | What it does |
 | --- | --- |
-| `.mcp.json` | Connects Claude to MasterKi's remote MCP server at `https://masterki.org/claude/mcp`: `list_decks`, `search_notes`, `read_notes`, `add_notes`, `edit_notes`, `delete_notes`, `add_flashcards`, and `view_flashcards`. |
-| `skills/make-flashcards` | Tells Claude how to write good flashcards (one fact per card, short answers, consistent direction for language cards), avoid duplicates, and edit or delete cards safely. |
+| `.mcp.json` | Connects Claude to MasterKi's remote MCP server at `https://masterki.org/claude/mcp`: `list_decks`, `search_notes`, `read_notes`, `prepare_cards`, `add_notes`, `edit_notes`, `delete_notes`, `add_flashcards`, and `view_flashcards`. |
+| `skills/make-flashcards` | Tells Claude how to write good flashcards (in the style of the user's own deck, one fact per card, short answers), skip words they already have, and edit or delete cards safely. |
 
 ## Install
 
